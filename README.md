@@ -56,7 +56,7 @@ flowchart TB
 
 FastAPI coordinates the agents; they do not call each other. The live steps use `DefaultAzureCredential`. Offline mode keeps the same retrieval and review flow but replaces both model calls with local rules. Dotted arrows show telemetry, not email delivery.
 
-### Nine cases to try
+### Ten cases to try
 
 These [synthetic dashboard examples](frontend/src/examples.json) exercise all six categories. The expected citations below refer to the [seeded knowledge base](backend/app/database/seed_data.py), not invented ticket numbers.
 
@@ -66,13 +66,14 @@ These [synthetic dashboard examples](frontend/src/examples.json) exercise all si
 | Home internet works, but the VPN certificate expired | VPN Support | #7 — Renew a VPN certificate |
 | Two Outlook messages remain unsent in the outbox | Outlook Support | #11 — Release messages stuck in the outbox |
 | Test page stuck in the floor printer's queue | Hardware Request | #15 — Troubleshoot printer problems |
+| Need access to Microsoft Teams (new employee sign-in) | Software Installation | #19 — Request Teams access |
 | New starter sees “access denied” in Microsoft Teams | Software Installation | #19 — Request Teams access |
 | All order-desk users stopped taking orders at 09:15 | Escalation | #23 — Coordinate a major service outage |
 | Authenticator lost after changing phones | Password Reset | #3 — Recover multi-factor authentication |
 | Work laptop has a broken screen | Hardware Request | #14 — Request a laptop replacement |
 | Reporting tool requests license activation | Software Installation | #20 — Request a software license |
 
-All nine match their expected category and article in offline mode. Live responses can vary. Separately, a live smoke test against version 1 of both agents in `proj-default` classified a synthetic home VPN connection failure as **VPN Support / Medium** and cited **#5 — Restore VPN connectivity**. This verifies the integration, not model accuracy across all categories.
+All ten match their expected category and article in offline mode. Live responses can vary. Separately, a live smoke test against version 1 of both agents in `proj-default` classified a synthetic home VPN connection failure as **VPN Support / Medium** and cited **#5 — Restore VPN connectivity**. This verifies the integration, not model accuracy across all categories.
 
 ## Run locally (Windows PowerShell)
 
