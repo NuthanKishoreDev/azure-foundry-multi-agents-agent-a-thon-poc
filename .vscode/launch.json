@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "configurations": [{
+    "name": "Service desk: FastAPI and built dashboard",
+    "type": "debugpy", "request": "launch", "module": "uvicorn",
+    "cwd": "${workspaceFolder}/backend",
+    "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+    "args": ["app.main:app", "--port", "8000", "--no-access-log"],
+    "console": "integratedTerminal"
+  }]
+}

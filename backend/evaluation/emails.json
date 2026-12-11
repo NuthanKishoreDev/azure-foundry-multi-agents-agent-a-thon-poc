@@ -1,0 +1,502 @@
+[
+  {
+    "email": "I'm back from parental leave and can't remember my work password. Where do I set a new one?",
+    "category": "Password Reset",
+    "articleId": 1
+  },
+  {
+    "email": "My password expired while I was traveling. Could you point me to the company reset page?",
+    "category": "Password Reset",
+    "articleId": 1
+  },
+  {
+    "email": "I changed my password Friday and the new one has slipped my mind. Can I reset it from home?",
+    "category": "Password Reset",
+    "articleId": 1
+  },
+  {
+    "email": "My browser no longer has my password saved, and I don't remember it. How do I recover access?",
+    "category": "Password Reset",
+    "articleId": 1
+  },
+  {
+    "email": "Hi IT, the sign-in page says I must replace my expired password before starting my shift. Where should I do that?",
+    "category": "Password Reset",
+    "articleId": 1
+  },
+  {
+    "email": "I mistyped my password several times and now my account is locked. Could you help me unlock it?",
+    "category": "Password Reset",
+    "articleId": 2
+  },
+  {
+    "email": "I know my password now but the portal says too many attempts and won't let me try again.",
+    "category": "Password Reset",
+    "articleId": 2
+  },
+  {
+    "email": "The kiosk says my staff account is blocked after repeated sign-in attempts. What do I do next?",
+    "category": "Password Reset",
+    "articleId": 2
+  },
+  {
+    "email": "Could you release the lock on my account? The self-service unlock button is greyed out.",
+    "category": "Password Reset",
+    "articleId": 2
+  },
+  {
+    "email": "I traded in my old phone and the authenticator approvals are still going there. How do I enroll this phone?",
+    "category": "Password Reset",
+    "articleId": 3
+  },
+  {
+    "email": "My password works but no verification code arrives for the second step. Can I verify another way?",
+    "category": "Password Reset",
+    "articleId": 3
+  },
+  {
+    "email": "The work account vanished from my authenticator after a factory reset. Can the identity desk help?",
+    "category": "Password Reset",
+    "articleId": 3
+  },
+  {
+    "email": "The phone I use for MFA is in for repair until Tuesday. Is there a backup verification method?",
+    "category": "Password Reset",
+    "articleId": 3
+  },
+  {
+    "email": "Does the staff portal expect my short staff ID or email address? It keeps rejecting my username.",
+    "category": "Password Reset",
+    "articleId": 4
+  },
+  {
+    "email": "I can sign in from my desk, but the reception keyboard types different symbols and my credentials are rejected.",
+    "category": "Password Reset",
+    "articleId": 4
+  },
+  {
+    "email": "Since my surname changed, the company login form says invalid credentials. Which username should I enter?",
+    "category": "Password Reset",
+    "articleId": 4
+  },
+  {
+    "email": "The browser fills in my old contractor ID on the sign-in screen. How do I use my employee account instead?",
+    "category": "Password Reset",
+    "articleId": 4
+  },
+  {
+    "email": "Web browsing works from home, but AnyConnect never gets past Connecting. Can you help before my shift?",
+    "category": "VPN Support",
+    "articleId": 5
+  },
+  {
+    "email": "GlobalProtect says gateway unavailable before the tunnel even starts. It worked from this hotel yesterday.",
+    "category": "VPN Support",
+    "articleId": 5
+  },
+  {
+    "email": "The VPN client on my loaner has no company profile to connect to. Where do I start?",
+    "category": "VPN Support",
+    "articleId": 5
+  },
+  {
+    "email": "Remote access times out on the initial connection attempt, even over my phone hotspot. What details do you need?",
+    "category": "VPN Support",
+    "articleId": 5
+  },
+  {
+    "email": "I'm working off-site and the VPN says the tunnel could not be established. Public websites load normally.",
+    "category": "VPN Support",
+    "articleId": 5
+  },
+  {
+    "email": "The VPN connects fine each morning but drops ten minutes into my shift. My home connection stays up.",
+    "category": "VPN Support",
+    "articleId": 6
+  },
+  {
+    "email": "The remote tunnel cuts out halfway through long transfers. Reconnecting works briefly. Could you investigate?",
+    "category": "VPN Support",
+    "articleId": 6
+  },
+  {
+    "email": "GlobalProtect has disconnected three times since lunch while my video call stayed up. Would timestamps help?",
+    "category": "VPN Support",
+    "articleId": 6
+  },
+  {
+    "email": "At the branch I have to rejoin the VPN every few minutes. It used to stay connected all day.",
+    "category": "VPN Support",
+    "articleId": 6
+  },
+  {
+    "email": "The VPN client says my device certificate expired yesterday. Can it be renewed before my next shift?",
+    "category": "VPN Support",
+    "articleId": 7
+  },
+  {
+    "email": "Remote access rejects my laptop with a certificate validity warning. The device clock looks right.",
+    "category": "VPN Support",
+    "articleId": 7
+  },
+  {
+    "email": "I received a notice that my managed VPN certificate expires Friday. How do I renew it beforehand?",
+    "category": "VPN Support",
+    "articleId": 7
+  },
+  {
+    "email": "Since the rebuild, AnyConnect reports no valid client certificate. Who can restore it?",
+    "category": "VPN Support",
+    "articleId": 7
+  },
+  {
+    "email": "The VPN icon is green but the intranet homepage won't resolve. Public pages load fine. Can you check?",
+    "category": "VPN Support",
+    "articleId": 8
+  },
+  {
+    "email": "I've connected from home but the mapped finance drive is unreachable. It opens normally at the office.",
+    "category": "VPN Support",
+    "articleId": 8
+  },
+  {
+    "email": "My VPN is active and payroll works, but the internal wiki hostname isn't found. Who should I tell?",
+    "category": "VPN Support",
+    "articleId": 8
+  },
+  {
+    "email": "Remote access shows connected. Only the internal booking site times out; my on-site colleague can open it.",
+    "category": "VPN Support",
+    "articleId": 8
+  },
+  {
+    "email": "Outlook closes as soon as the splash screen appears. My mailbox opens in a browser, so I'm writing from there.",
+    "category": "Outlook Support",
+    "articleId": 9
+  },
+  {
+    "email": "Clicking the Outlook desktop icon does nothing, even after rebooting. How do I get it started?",
+    "category": "Outlook Support",
+    "articleId": 9
+  },
+  {
+    "email": "The mail client hangs at Loading Profile and never opens a window. I'm reading mail on my phone for now.",
+    "category": "Outlook Support",
+    "articleId": 9
+  },
+  {
+    "email": "Outlook says it cannot open the main window at startup. Could someone help before my afternoon shift?",
+    "category": "Outlook Support",
+    "articleId": 9
+  },
+  {
+    "email": "New mail shows up on the web but my desktop inbox ends at yesterday afternoon. How do I get it caught up?",
+    "category": "Outlook Support",
+    "articleId": 10
+  },
+  {
+    "email": "Outlook says Working Offline although I can browse normally. My inbox hasn't refreshed all morning.",
+    "category": "Outlook Support",
+    "articleId": 10
+  },
+  {
+    "email": "My colleague can see today's mail in our shared mailbox, but my Outlook copy hasn't synchronized since Monday.",
+    "category": "Outlook Support",
+    "articleId": 10
+  },
+  {
+    "email": "Folders I moved on the web are unchanged in desktop Outlook. Send/Receive reports a sync error. What next?",
+    "category": "Outlook Support",
+    "articleId": 10
+  },
+  {
+    "email": "I sent the budget pack an hour ago, but it's still in my Outbox with the attachment. Other mail is arriving.",
+    "category": "Outlook Support",
+    "articleId": 11
+  },
+  {
+    "email": "Outlook has said Sending 1 of 1 all afternoon. The recipient hasn't seen my message. How can I release it?",
+    "category": "Outlook Support",
+    "articleId": 11
+  },
+  {
+    "email": "Three replies are sitting unsent after I came back online. They don't move out of the Outbox when I retry.",
+    "category": "Outlook Support",
+    "articleId": 11
+  },
+  {
+    "email": "I'm writing from webmail because even a plain text test from the desktop app stays in the Outbox.",
+    "category": "Outlook Support",
+    "articleId": 11
+  },
+  {
+    "email": "Outlook warns my mailbox is at 99 percent. Which older items can I archive without losing records we need?",
+    "category": "Outlook Support",
+    "articleId": 12
+  },
+  {
+    "email": "Customers get a mailbox full notice when they email me. Could you help me free up space?",
+    "category": "Outlook Support",
+    "articleId": 12
+  },
+  {
+    "email": "The shared support mailbox reached its storage limit during month end. Can someone review the quota?",
+    "category": "Outlook Support",
+    "articleId": 12
+  },
+  {
+    "email": "I archived last year's correspondence but Outlook still says I'm over quota. Which storage figure should I check?",
+    "category": "Outlook Support",
+    "articleId": 12
+  },
+  {
+    "email": "My manager shared her Outlook calendar but it opens blank on my desktop. She can see all the appointments.",
+    "category": "Outlook Support",
+    "articleId": 13
+  },
+  {
+    "email": "I accepted the design review invitation, yet the meeting isn't on my calendar. Can you help me find it?",
+    "category": "Outlook Support",
+    "articleId": 13
+  },
+  {
+    "email": "Our Monday meeting moved to Tuesday. Outlook on the web shows Tuesday, but the desktop calendar still shows Monday.",
+    "category": "Outlook Support",
+    "articleId": 13
+  },
+  {
+    "email": "I received the workshop cancellation, but the event is still blocking my Outlook calendar. How do I reconcile it?",
+    "category": "Outlook Support",
+    "articleId": 13
+  },
+  {
+    "email": "The hinge on my work laptop cracked and the lid won't stay open. Can I request a replacement?",
+    "category": "Hardware Request",
+    "articleId": 14
+  },
+  {
+    "email": "My notebook has a broken built-in screen after a fall. How do I arrange a swap and return the damaged machine?",
+    "category": "Hardware Request",
+    "articleId": 14
+  },
+  {
+    "email": "The asset review flagged my workstation for replacement. Which form should I use to request the new computer?",
+    "category": "Hardware Request",
+    "articleId": 14
+  },
+  {
+    "email": "The casing on laptop LT-218 has split near the trackpad. I'd like to exchange the machine rather than keep using it.",
+    "category": "Hardware Request",
+    "articleId": 14
+  },
+  {
+    "email": "The print queue says completed, but nothing comes out of the west hallway printer. A test page didn't print either.",
+    "category": "Hardware Request",
+    "articleId": 15
+  },
+  {
+    "email": "The copier on level two reports a paper jam even after the tray was cleared. Could someone check it?",
+    "category": "Hardware Request",
+    "articleId": 15
+  },
+  {
+    "email": "Our shipping labels are printing almost blank. The label printer shows a toner warning; where do I log this?",
+    "category": "Hardware Request",
+    "articleId": 15
+  },
+  {
+    "email": "A document is holding up the reception printer queue. Nobody's jobs behind it will print. Can you help?",
+    "category": "Hardware Request",
+    "articleId": 15
+  },
+  {
+    "email": "Could I order a second monitor for the standing desk? I need to work with two spreadsheets side by side.",
+    "category": "Hardware Request",
+    "articleId": 16
+  },
+  {
+    "email": "My dock no longer detects either external display. Both work when connected directly. Can I exchange the dock?",
+    "category": "Hardware Request",
+    "articleId": 16
+  },
+  {
+    "email": "The left mouse button registers two clicks each time. Could the equipment desk issue a spare for my shift?",
+    "category": "Hardware Request",
+    "articleId": 16
+  },
+  {
+    "email": "The mic on my USB headset has failed in every call app. Where do I request another headset?",
+    "category": "Hardware Request",
+    "articleId": 16
+  },
+  {
+    "email": "My laptop shuts off the instant I unplug it, although the battery indicator reads 80 percent. Who can service it?",
+    "category": "Hardware Request",
+    "articleId": 17
+  },
+  {
+    "email": "My company charger no longer lights up and the laptop isn't charging. Could I get an approved power adapter?",
+    "category": "Hardware Request",
+    "articleId": 17
+  },
+  {
+    "email": "There's a bulge in the battery area of my notebook. I've stopped using it. Who should collect it?",
+    "category": "Hardware Request",
+    "articleId": 17
+  },
+  {
+    "email": "Our workstation won't power on even at a known working outlet. No lights or fan sounds. Can hardware take a look?",
+    "category": "Hardware Request",
+    "articleId": 17
+  },
+  {
+    "email": "Could you install the approved PDF reader on my work PC? I can't find it in the company catalog.",
+    "category": "Software Installation",
+    "articleId": 18
+  },
+  {
+    "email": "I need the diagramming app our team uses, but Software Center doesn't list it for my device. How do I request installation?",
+    "category": "Software Installation",
+    "articleId": 18
+  },
+  {
+    "email": "Please deploy the approved barcode utility to our packing station so we can configure the new scanners.",
+    "category": "Software Installation",
+    "articleId": 18
+  },
+  {
+    "email": "I'm onboarding a designer who needs the company font manager installed before Monday. Which request should I raise?",
+    "category": "Software Installation",
+    "articleId": 18
+  },
+  {
+    "email": "The statistics package is approved for our project, but I don't have permission to install it locally. Can IT arrange setup?",
+    "category": "Software Installation",
+    "articleId": 18
+  },
+  {
+    "email": "Microsoft Teams says I don't have access to this organization, although I can open my other company apps.",
+    "category": "Software Installation",
+    "articleId": 19
+  },
+  {
+    "email": "Teams isn't available to my new starter account in the app portal. Can our workspace administrator enable it?",
+    "category": "Software Installation",
+    "articleId": 19
+  },
+  {
+    "email": "I moved from contractor to employee and can no longer open the company Teams workspace. How do I request access again?",
+    "category": "Software Installation",
+    "articleId": 19
+  },
+  {
+    "email": "Teams is in the catalog but the launch button says access denied. I'd like to join my department's channel.",
+    "category": "Software Installation",
+    "articleId": 19
+  },
+  {
+    "email": "Visio is installed but opens in viewer mode and asks for a license. Could I request an editor seat?",
+    "category": "Software Installation",
+    "articleId": 20
+  },
+  {
+    "email": "The analytics subscription on my account expired. My manager approved continued use. Who handles renewal?",
+    "category": "Software Installation",
+    "articleId": 20
+  },
+  {
+    "email": "Could we transfer a spare design software licence to our new illustrator? The application is already on the device.",
+    "category": "Software Installation",
+    "articleId": 20
+  },
+  {
+    "email": "My PDF editor says activation required when I try to edit a document. How do I get the paid edition assigned?",
+    "category": "Software Installation",
+    "articleId": 20
+  },
+  {
+    "email": "The spreadsheet app update reaches 90 percent and then rolls back to the previous version. What should I try?",
+    "category": "Software Installation",
+    "articleId": 21
+  },
+  {
+    "email": "Yesterday's patch for our scheduling tool failed with error U17. Retrying after a reboot gave the same error.",
+    "category": "Software Installation",
+    "articleId": 21
+  },
+  {
+    "email": "My installed CAD software still opens, but its upgrade gets stuck at Preparing. Can you help me complete the update?",
+    "category": "Software Installation",
+    "articleId": 21
+  },
+  {
+    "email": "Software Center keeps offering the same browser update after reporting installation failed. Which details should I send?",
+    "category": "Software Installation",
+    "articleId": 21
+  },
+  {
+    "email": "Ticket SD-418 has been reopened twice with the same symptoms. Please have a second-level specialist take ownership.",
+    "category": "Escalation",
+    "articleId": 22
+  },
+  {
+    "email": "I followed every step on my service ticket last week and the problem remains. Can I speak to a supervisor?",
+    "category": "Escalation",
+    "articleId": 22
+  },
+  {
+    "email": "Could you escalate my unresolved desk request? The promised callback date has passed and the team has no next step.",
+    "category": "Escalation",
+    "articleId": 22
+  },
+  {
+    "email": "Support closed SD-773 as resolved, but the workaround never worked for me. Please refer this case for further review.",
+    "category": "Escalation",
+    "articleId": 22
+  },
+  {
+    "email": "Production order entry stopped at 09:15 for all three warehouses. Nobody can process shipments. Please coordinate a response.",
+    "category": "Escalation",
+    "articleId": 23
+  },
+  {
+    "email": "Both offices lost the customer portal at the same time. Every user gets service unavailable. Is an incident open?",
+    "category": "Escalation",
+    "articleId": 23
+  },
+  {
+    "email": "Payroll processing is down company wide on pay day. Both shifts report the same outage. Who is coordinating recovery?",
+    "category": "Escalation",
+    "articleId": 23
+  },
+  {
+    "email": "Dispatch went offline at noon and every region has confirmed it. Please notify the incident lead.",
+    "category": "Escalation",
+    "articleId": 23
+  },
+  {
+    "email": "Checkout is down across all stores. Managers in six locations confirmed no transactions are going through.",
+    "category": "Escalation",
+    "articleId": 23
+  },
+  {
+    "email": "I received a message claiming to be payroll with an unfamiliar sign-in link. I didn't click it. Where do I report suspected phishing?",
+    "category": "Escalation",
+    "articleId": 24
+  },
+  {
+    "email": "My account sent messages overnight that I didn't write. I suspect it's compromised and would like security to investigate.",
+    "category": "Escalation",
+    "articleId": 24
+  },
+  {
+    "email": "Endpoint protection flagged possible malware on my workstation during lunch. I've stopped working on it. Please contact the response team.",
+    "category": "Escalation",
+    "articleId": 24
+  },
+  {
+    "email": "Several files on my desk PC were renamed and a ransom note appeared. How do I report this incident to security?",
+    "category": "Escalation",
+    "articleId": 24
+  }
+]

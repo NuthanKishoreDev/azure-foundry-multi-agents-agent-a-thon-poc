@@ -1,0 +1,1214 @@
+{
+  "mode": "offline",
+  "samples": 100,
+  "method": "Exact category and gold article match; lexical grounding, output-contract adherence and sentence-form fluency proxies. Not a live-model evaluation.",
+  "metrics": {
+    "categoryAccuracy": 0.94,
+    "groundedness": 1.0,
+    "relevance": 0.65,
+    "taskAdherence": 1,
+    "fluency": 1
+  },
+  "cases": [
+    {
+      "case": 1,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 1,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 2,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 1,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 3,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 1,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 4,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 1,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 5,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 1,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 6,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 2,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 7,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 2,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 8,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 4,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 9,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 2,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 10,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 3,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 11,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 3,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 12,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 3,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 13,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 3,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 14,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 0,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 15,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 4,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 16,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 4,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 17,
+      "predictedCategory": "Password Reset",
+      "predictedArticleId": 4,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 18,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 19,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 20,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 21,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 22,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 23,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 24,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 25,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 26,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 27,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 28,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 29,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 7,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 30,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 31,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 32,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 0,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 33,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 34,
+      "predictedCategory": "VPN Support",
+      "predictedArticleId": 5,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 35,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 36,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 37,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 38,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 39,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 10,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 40,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 41,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 42,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 43,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 11,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 44,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 45,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 11,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 46,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 11,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 47,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 48,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 12,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 49,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 12,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 50,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 51,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 0,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 52,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 13,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 53,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 54,
+      "predictedCategory": "Outlook Support",
+      "predictedArticleId": 9,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 55,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 56,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 57,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 58,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 59,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 15,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 60,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 15,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 61,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 15,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 62,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 15,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 63,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 16,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 64,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 16,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 65,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 16,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 66,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 16,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 67,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 68,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 17,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 69,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 70,
+      "predictedCategory": "Hardware Request",
+      "predictedArticleId": 14,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 71,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 18,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 72,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 18,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 73,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 0,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 74,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 0,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 75,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 18,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 76,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 19,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 77,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 19,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 78,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 19,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 79,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 19,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 80,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 20,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 81,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 0,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 82,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 18,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 83,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 20,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 84,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 21,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 85,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 21,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 86,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 21,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 87,
+      "predictedCategory": "Software Installation",
+      "predictedArticleId": 18,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 88,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 89,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 90,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 91,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 92,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 93,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 94,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 23,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 95,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 96,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 97,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 24,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 98,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 24,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 99,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 24,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 1,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    },
+    {
+      "case": 100,
+      "predictedCategory": "Escalation",
+      "predictedArticleId": 22,
+      "scores": {
+        "categoryAccuracy": 1,
+        "groundedness": 1.0,
+        "relevance": 0,
+        "taskAdherence": 1,
+        "fluency": 1
+      }
+    }
+  ]
+}
